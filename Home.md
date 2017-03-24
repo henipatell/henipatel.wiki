@@ -1,1 +1,5 @@
-Welcome to the AmigosFunFiesta wiki!
+<html>
+<head>
+<h1>Welcome<h1>
+</head>
+</html>
